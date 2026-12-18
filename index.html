@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PestNova — Pest Control Business Management SaaS | Tasak Technologies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/landing.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+  <!-- Promotional Offer Banner -->
+  <div id="pnOfferBanner" class="pn-offer-banner d-none"></div>
+
+  <!-- Sticky Navbar -->
+  <nav class="navbar navbar-expand-lg pn-navbar sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold font-heading" href="index.html">
+        <img src="assets/images/logo.svg" alt="PestNova Logo" width="34" height="34">
+        <span class="fs-5">Pest<span style="color: var(--pn-primary);">Nova</span></span>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#pnNavbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="pnNavbarNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+          <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2">
+          <a href="pages/technician-app.html" class="btn btn-sm btn-pn-soft d-none d-xl-inline-flex align-items-center gap-1">
+            <i class="bi bi-phone"></i> Tech App
+          </a>
+          <a href="pages/login.html" class="btn btn-sm btn-pn-outline">Login</a>
+          <a href="pages/register.html" class="btn btn-sm btn-pn-primary">Get Started</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="pn-hero">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <div class="pn-hero-badge">
+            <i class="bi bi-shield-check text-success"></i>
+            <span id="cmsHeroBadge">Smart Pest Control Business Management</span>
+          </div>
+          <h1 id="cmsHeroHeadline" class="fw-bold">Run Your Pest Control Business Smarter.</h1>
+          <p id="cmsHeroDescription" class="lead text-secondary mb-4">
+            Manage customers, service schedules, telecalling agents, technicians, and renewals from one powerful platform.
+          </p>
+          <div class="d-flex flex-wrap gap-3 mb-4">
+            <a href="pages/login.html" id="cmsHeroCtaPrimary" class="btn btn-pn-primary btn-lg px-4">
+              <i class="bi bi-play-circle me-2"></i>Start Free Demo
+            </a>
+            <a href="#features" id="cmsHeroCtaSecondary" class="btn btn-pn-outline btn-lg px-4">
+              Explore Features
+            </a>
+          </div>
+          <div class="d-flex flex-wrap align-items-center gap-4 text-secondary small">
+            <span><i class="bi bi-check-circle-fill text-success me-1"></i> Interactive Frontend Demo</span>
+            <span><i class="bi bi-check-circle-fill text-success me-1"></i> 4-Role Instant Login</span>
+            <span><i class="bi bi-check-circle-fill text-success me-1"></i> By Tasak Technologies</span>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="pn-hero-mockup">
+            <img src="assets/images/hero-illustration.svg" alt="PestNova Dashboard Preview" class="img-fluid rounded-3">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="pn-section bg-white">
+    <div class="container">
+      <div class="text-center mx-auto mb-5" style="max-width: 680px;">
+        <div class="pn-section-subtitle">Complete Platform</div>
+        <h2 class="h1 mb-3">Everything You Need to Scale Your Pest Control Operations</h2>
+        <p class="text-secondary">From automated 4-visit service scheduling to telecalling commissions and technician attendance.</p>
+      </div>
+      <div class="row g-4" id="pnFeaturesGrid"></div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section class="pn-section" style="background-color: var(--pn-bg);">
+    <div class="container">
+      <div class="text-center mx-auto mb-5" style="max-width: 620px;">
+        <div class="pn-section-subtitle">Simple Onboarding</div>
+        <h2 class="h1 mb-2">How PestNova Works</h2>
+        <p class="text-secondary">Go live in minutes with a streamlined 4-step workflow.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="pn-card p-4 h-100 text-center">
+            <div class="pn-step-number mx-auto">1</div>
+            <h5 class="h6 fw-bold">Register your business</h5>
+            <p class="small text-secondary mb-0">Sign up with your business details, GST info, and select a subscription plan.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="pn-card p-4 h-100 text-center">
+            <div class="pn-step-number mx-auto">2</div>
+            <h5 class="h6 fw-bold">Import or add customers</h5>
+            <p class="small text-secondary mb-0">Upload Excel leads for telecalling or add service contracts with auto-calculated visits.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="pn-card p-4 h-100 text-center">
+            <div class="pn-step-number mx-auto">3</div>
+            <h5 class="h6 fw-bold">Manage services &amp; technicians</h5>
+            <p class="small text-secondary mb-0">Assign field technicians, track attendance, and monitor daily service completion.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="pn-card p-4 h-100 text-center">
+            <div class="pn-step-number mx-auto">4</div>
+            <h5 class="h6 fw-bold">Grow your business</h5>
+            <p class="small text-secondary mb-0">Never miss a renewal, reward top calling agents, and export GST &amp; revenue reports.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="pn-section bg-white">
+    <div class="container">
+      <div class="text-center mx-auto mb-4" style="max-width: 640px;">
+        <div class="pn-section-subtitle">Transparent Demo Pricing</div>
+        <h2 class="h1 mb-3">Plans Built for Every Stage</h2>
+        <p class="text-secondary mb-4">Prices &amp; promotional offers can be customized live from the Super Admin panel.</p>
+        <div class="d-inline-flex align-items-center gap-3 bg-light px-4 py-2 rounded-pill border">
+          <span class="small fw-semibold">Monthly</span>
+          <div class="form-check form-switch m-0">
+            <input class="form-check-input" type="checkbox" role="switch" id="pnBillingToggle" style="cursor:pointer;">
+          </div>
+          <span class="small fw-semibold">Yearly <span class="pn-badge pn-badge-success ms-1">Save 20%</span></span>
+        </div>
+      </div>
+      <div class="row g-4 mt-2" id="pnPricingGrid"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="pn-section" style="background-color: var(--pn-light);">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <div class="pn-section-subtitle">About PestNova</div>
+          <h2 id="cmsAboutTitle" class="h1 mb-3">Built Exclusively for Modern Pest Management Teams</h2>
+          <p id="cmsAboutDescription" class="text-secondary mb-4">
+            Developed by Tasak Technologies, PestNova replaces messy spreadsheets and missed follow-ups with a unified operating system for pest control contractors across India.
+          </p>
+          <div class="row g-3">
+            <div class="col-6">
+              <div class="pn-card p-3">
+                <div class="h4 fw-bold text-success mb-0">4-Visit</div>
+                <div class="small text-secondary">Auto Service Scheduling</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="pn-card p-3">
+                <div class="h4 fw-bold text-success mb-0">100%</div>
+                <div class="small text-secondary">Browser Demo Persistence</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="pn-card p-4">
+            <h5 class="fw-bold mb-3"><i class="bi bi-lightning-charge-fill text-warning me-2"></i>Quick Demo Portals</h5>
+            <div class="d-grid gap-2">
+              <a href="pages/login.html" class="btn btn-pn-soft text-start d-flex justify-content-between align-items-center">
+                <span><i class="bi bi-building me-2"></i>Contractor &amp; Telecalling Dashboard</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+              <a href="pages/technician-app.html" class="btn btn-pn-soft text-start d-flex justify-content-between align-items-center">
+                <span><i class="bi bi-phone me-2"></i>Technician Mobile App Preview</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+              <a href="pages/super-admin.html" class="btn btn-pn-soft text-start d-flex justify-content-between align-items-center">
+                <span><i class="bi bi-shield-lock me-2"></i>Super Admin Control Panel</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="pn-section bg-white">
+    <div class="container">
+      <div class="text-center mb-5">
+        <div class="pn-section-subtitle">Customer Stories</div>
+        <h2 class="h1">Trusted by Growing Pest Control Teams</h2>
+      </div>
+      <div class="row g-4" id="cmsTestimonialsGrid"></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="pn-section" style="background-color: var(--pn-bg);">
+    <div class="container">
+      <div class="row g-5 align-items-start">
+        <div class="col-lg-4">
+          <div class="pn-section-subtitle"><i class="fa-solid fa-circle-question me-1"></i> Support &amp; FAQ</div>
+          <h2 class="h1 mb-3">Frequently Asked Questions</h2>
+          <p class="text-secondary mb-4">
+            Everything you need to know about the PestNova interactive SaaS demo, pricing controls, and simulated workflows.
+          </p>
+          <div class="pn-card pn-faq-help-card p-4">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <div class="pn-feature-icon mb-0">
+                <i class="fa-solid fa-headset"></i>
+              </div>
+              <div>
+                <h6 class="fw-bold mb-0">Need a Guided Walkthrough?</h6>
+                <small class="text-secondary">Talk to Tasak Technologies</small>
+              </div>
+            </div>
+            <p class="small text-secondary mb-3">
+              Want to see how PestNova can be customized for your pest management team?
+            </p>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="#contact" class="btn btn-sm btn-pn-primary">
+                <i class="fa-solid fa-paper-plane me-1"></i> Contact Sales
+              </a>
+              <a href="pages/login.html" class="btn btn-sm btn-pn-outline">
+                <i class="fa-solid fa-play me-1"></i> Try Demo
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <div class="accordion pn-faq-accordion" id="cmsFaqAccordion"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="pn-section bg-white">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-5">
+          <div class="pn-section-subtitle">Contact Tasak Technologies</div>
+          <h2 class="h1 mb-3">Ready to Digitize Your Pest Control Business?</h2>
+          <p class="text-secondary mb-4">Reach out for a guided walkthrough or custom enterprise deployment.</p>
+          <div class="d-flex flex-column gap-3 small">
+            <div><i class="bi bi-envelope-fill text-success me-2"></i><span id="cmsContactEmail">hello@tasaktechnologies.com</span></div>
+            <div><i class="bi bi-telephone-fill text-success me-2"></i><span id="cmsContactPhone">+91 98390 11223</span></div>
+            <div><i class="bi bi-geo-alt-fill text-success me-2"></i><span id="cmsContactAddress">Tasak Technologies, Gomti Nagar, Lucknow, Uttar Pradesh</span></div>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <form id="pnContactForm" class="pn-card p-4">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label">Your Name</label>
+                <input type="text" class="form-control" required placeholder="Rajesh Verma">
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Mobile Number</label>
+                <input type="tel" class="form-control" required placeholder="9839011223">
+              </div>
+              <div class="col-12">
+                <label class="form-label">Business Name</label>
+                <input type="text" class="form-control" required placeholder="Lucknow Shield Pest Control">
+              </div>
+              <div class="col-12">
+                <label class="form-label">Message</label>
+                <textarea class="form-control" rows="3" required placeholder="Tell us about your team size and requirements..."></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-pn-primary px-4">Send Demo Inquiry</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="pn-footer">
+    <div class="container">
+      <!-- Top Footer CTA -->
+      <div class="pn-footer-cta p-4 p-md-5 mb-5 rounded-4">
+        <div class="row align-items-center g-3">
+          <div class="col-lg-8">
+            <span class="badge bg-white bg-opacity-10 text-white mb-2 px-3 py-1 rounded-pill">
+              <i class="fa-solid fa-sparkles me-1 text-warning"></i> Interactive SaaS Demo
+            </span>
+            <h3 class="h4 text-white fw-bold mb-1">Grow Your Pest Control Business with PestNova</h3>
+            <p class="small text-white-50 mb-0">Explore all 4 portals — Contractor, Telecalling Agent, Technician App &amp; Super Admin.</p>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <div class="d-flex flex-wrap gap-2 justify-content-lg-end">
+              <a href="pages/login.html" class="btn btn-light fw-semibold px-3">
+                <i class="fa-solid fa-right-to-bracket me-1 text-success"></i> Launch Demo
+              </a>
+              <a href="pages/register.html" class="btn btn-outline-light fw-semibold px-3">
+                <i class="fa-solid fa-rocket me-1"></i> Get Started
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4 pb-4 border-bottom border-white border-opacity-10">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <img src="assets/images/logo.svg" alt="PestNova" width="36" height="36">
+            <span class="fs-4 fw-bold text-white font-heading">PestNova</span>
+          </div>
+          <p class="small mb-2 text-white-50">
+            One Platform. Complete Pest Control Business Management. Built for contractors, telecalling teams, and field technicians.
+          </p>
+          <p class="small text-white mb-3">
+            <i class="fa-solid fa-code me-1 text-success"></i> Developed by <strong>Tasak Technologies</strong>
+          </p>
+          <div class="d-flex gap-2">
+            <a href="#contact" class="pn-social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#contact" class="pn-social-btn" aria-label="X Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#contact" class="pn-social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#contact" class="pn-social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#contact" class="pn-social-btn" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h6 class="text-white fw-bold mb-3">Product</h6>
+          <ul class="list-unstyled d-grid gap-2">
+            <li><a href="#features" class="pn-footer-link"><i class="fa-solid fa-angle-right me-2"></i>Features</a></li>
+            <li><a href="pages/pricing.html" class="pn-footer-link"><i class="fa-solid fa-angle-right me-2"></i>Pricing</a></li>
+            <li><a href="#faq" class="pn-footer-link"><i class="fa-solid fa-angle-right me-2"></i>FAQ</a></li>
+            <li><a href="pages/login.html" class="pn-footer-link"><i class="fa-solid fa-angle-right me-2"></i>Demo Login</a></li>
+            <li><a href="pages/technician-app.html" class="pn-footer-link"><i class="fa-solid fa-angle-right me-2"></i>Technician App</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <h6 class="text-white fw-bold mb-3">Portals</h6>
+          <ul class="list-unstyled d-grid gap-2">
+            <li><a href="pages/contractor-dashboard.html" class="pn-footer-link"><i class="fa-solid fa-building me-2"></i>Contractor Dashboard</a></li>
+            <li><a href="pages/super-admin.html" class="pn-footer-link"><i class="fa-solid fa-shield-halved me-2"></i>Super Admin Panel</a></li>
+            <li><a href="pages/register.html" class="pn-footer-link"><i class="fa-solid fa-user-plus me-2"></i>Contractor Registration</a></li>
+            <li><a href="#about" class="pn-footer-link"><i class="fa-solid fa-circle-info me-2"></i>About Tasak Tech</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h6 class="text-white fw-bold mb-3">Contact &amp; Legal</h6>
+          <ul class="list-unstyled d-grid gap-2 mb-3 small text-white-50">
+            <li><i class="fa-solid fa-envelope me-2 text-success"></i>hello@tasaktechnologies.com</li>
+            <li><i class="fa-solid fa-phone me-2 text-success"></i>+91 98390 11223</li>
+            <li><i class="fa-solid fa-location-dot me-2 text-success"></i>Gomti Nagar, Lucknow, UP</li>
+          </ul>
+          <div class="d-flex flex-wrap gap-3 pt-2 border-top border-white border-opacity-10">
+            <a href="#" class="pn-footer-link small" data-bs-toggle="modal" data-bs-target="#privacyModal">Privacy</a>
+            <a href="#" class="pn-footer-link small" data-bs-toggle="modal" data-bs-target="#termsModal">Terms</a>
+            <a href="#" class="pn-footer-link small" data-bs-toggle="modal" data-bs-target="#refundModal">Refund</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="d-flex flex-wrap justify-content-between align-items-center pt-4 gap-2 small text-white-50">
+        <span>&copy; 2026 <strong class="text-white">PestNova</strong> by <strong class="text-white">Tasak Technologies</strong>. All rights reserved.</span>
+        <span class="badge bg-white bg-opacity-10 text-white fw-normal px-3 py-2 rounded-pill">
+          <i class="fa-solid fa-database me-1 text-warning"></i> Demo Mode — Simulated Data Stored Locally
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Legal Modals -->
+  <div class="modal fade" id="privacyModal" tabindex="-1"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h5 class="modal-title">Privacy Policy (Demo)</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body small text-secondary">PestNova Demo stores all sample and entered records strictly in your browser's LocalStorage. No personal data is transmitted to external servers, SMS gateways, or payment processors.</div></div></div></div>
+  <div class="modal fade" id="termsModal" tabindex="-1"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h5 class="modal-title">Terms &amp; Conditions (Demo)</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body small text-secondary">This application is an interactive SaaS product prototype created by Tasak Technologies. All SMS reminders, OTPs, GPS coordinates, and Razorpay checkouts are simulated for demonstration purposes.</div></div></div></div>
+  <div class="modal fade" id="refundModal" tabindex="-1"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h5 class="modal-title">Refund Policy (Demo)</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body small text-secondary">Demo subscription payments are simulated and involve no real monetary transactions. Production subscriptions follow Tasak Technologies' 14-day cancellation and refund policy.</div></div></div></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/storage.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/landing.js"></script>
+</body>
+</html>
